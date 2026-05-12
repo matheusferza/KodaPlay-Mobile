@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">KodaPlay icon</title>
+  <desc id="desc">A green rounded Koda-style app icon with a white K, play symbol, and orange corner accent.</desc>
+  <defs>
+    <linearGradient id="greenDepth" x1="62" x2="420" y1="58" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14984d"/>
+      <stop offset="1" stop-color="#0b7437"/>
+    </linearGradient>
+  </defs>
+  <rect width="398" height="398" x="57" y="57" fill="url(#greenDepth)" rx="102"/>
+  <rect width="366" height="366" x="73" y="73" fill="none" stroke="#fff" stroke-width="34" rx="88"/>
+  <rect width="274" height="274" x="119" y="119" fill="none" stroke="#fff" stroke-width="10" opacity=".92" rx="58"/>
+  <path fill="#fff" d="M183 156h55v112l107-112h76L300 280l132 160h-79L259 322l-21 22v96h-55V156Z"/>
+  <circle cx="330" cy="330" r="64" fill="#0f8f45" stroke="#fff" stroke-width="24"/>
+  <path fill="#fff" d="m321 295 62 35-62 35v-70Z"/>
+  <path fill="#ff7816" d="m373 3 125 91-50 143L373 3Z"/>
+  <path fill="#ff7816" d="m438 194 80 65-113 20 33-85Z"/>
+</svg>

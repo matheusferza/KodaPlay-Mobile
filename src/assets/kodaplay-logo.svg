@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="132" viewBox="0 0 540 132" role="img" aria-labelledby="title desc">
+  <title id="title">KodaPlay logo</title>
+  <desc id="desc">KodaPlay wordmark with a rounded Koda-style music player icon.</desc>
+  <defs>
+    <linearGradient id="greenDepth" x1="12" x2="112" y1="10" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14984d"/>
+      <stop offset="1" stop-color="#0b7437"/>
+    </linearGradient>
+  </defs>
+  <g fill="none">
+    <rect width="106" height="106" x="13" y="13" fill="url(#greenDepth)" rx="27"/>
+    <rect width="98" height="98" x="17" y="17" stroke="#fff" stroke-width="8" rx="24"/>
+    <rect width="74" height="74" x="29" y="29" stroke="#fff" stroke-width="3" opacity=".92" rx="19"/>
+    <path fill="#fff" d="M48 40h14v29l28-29h20L78 73l35 42H93L68 84l-6 6v25H48V40Z"/>
+    <circle cx="84" cy="84" r="16" fill="#0f8f45" stroke="#fff" stroke-width="6"/>
+    <path fill="#fff" d="m82 75 16 9-16 9V75Z"/>
+    <path fill="#ff7816" d="m95 6 45 33-19 52L95 6Z"/>
+    <path fill="#ff7816" d="m117 73 32 26-45 8 13-34Z"/>
+  </g>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" font-weight="900" letter-spacing="0">
+    <text x="154" y="78" fill="#0f8f45" font-size="66">Koda</text>
+    <text x="313" y="78" fill="#ff7816" font-size="66">Play</text>
+    <path fill="#0f8f45" d="M145 103h14l-9 15h-14l9-15Zm25 0h14l-9 15h-14l9-15Zm25 0h14l-9 15h-14l9-15Z"/>
+    <path fill="#ff7816" d="M319 106h95v8h-95z"/>
+    <path fill="#fff" d="m431 99 32 18-32 18V99Z"/>
+  </g>
+</svg>

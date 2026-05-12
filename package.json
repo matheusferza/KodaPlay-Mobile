@@ -1,0 +1,63 @@
+{
+  "name": "kodaplay-mobile",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Player offline para musicas locais.",
+  "author": "Koda System",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && cap sync android",
+    "android:debug": "npm run cap:sync && cd android && gradlew.bat assembleDebug",
+    "android:open": "cap open android",
+    "desktop": "npm run build && electron .",
+    "desktop:build": "npm run build && electron-builder --win"
+  },
+  "build": {
+    "appId": "com.kodasystem.kodaplay",
+    "productName": "KodaPlay Mobile",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "public/favicon.ico",
+      "package.json"
+    ],
+    "win": {
+      "icon": "public/favicon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "KodaPlay"
+    }
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "electron": "^42.0.1",
+    "electron-builder": "^26.8.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.3",
+    "@capacitor/core": "^8.3.3",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}

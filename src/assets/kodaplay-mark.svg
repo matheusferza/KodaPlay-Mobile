@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="132" viewBox="0 0 132 132" role="img" aria-labelledby="title desc">
+  <title id="title">KodaPlay mark</title>
+  <desc id="desc">Koda-style green app mark with a music play symbol.</desc>
+  <defs>
+    <linearGradient id="greenDepth" x1="14" x2="112" y1="12" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14984d"/>
+      <stop offset="1" stop-color="#0b7437"/>
+    </linearGradient>
+  </defs>
+  <rect width="106" height="106" x="13" y="13" fill="url(#greenDepth)" rx="27"/>
+  <rect width="98" height="98" x="17" y="17" fill="none" stroke="#fff" stroke-width="8" rx="24"/>
+  <rect width="74" height="74" x="29" y="29" fill="none" stroke="#fff" stroke-width="3" opacity=".92" rx="19"/>
+  <path fill="#fff" d="M48 40h14v29l28-29h20L78 73l35 42H93L68 84l-6 6v25H48V40Z"/>
+  <circle cx="84" cy="84" r="16" fill="#0f8f45" stroke="#fff" stroke-width="6"/>
+  <path fill="#fff" d="m82 75 16 9-16 9V75Z"/>
+  <path fill="#ff7816" d="m94 7 44 32-18 51L94 7Z"/>
+  <path fill="#ff7816" d="m117 73 29 24-41 7 12-31Z"/>
+</svg>
